@@ -24,6 +24,13 @@
         <section id="resume">
             <h1>S1rGreeN</h1>
             <p>Full Stack Developer and Data Science Engineer</p>
+
+            <img src="images/Profile Photo.jpg" alt="Profile Fhoto" width="400" height="400">
+        </section>
+
+        <section>
+            <p>Just for fun, if you want to explore my resume with my favourite song, you just have to click belown:</p>
+            <iframe width="800" height="200" src="https://www.youtube.com/embed/KBW7m4XsZks?si=4wdf1WJHdoEtvndx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </section>
 
         <section id="experience">
@@ -37,7 +44,69 @@
 
         <section id="education">
             <h2>Education</h2>
+            <p>
+                Data Science and Artifical Intelligence in Process at <strong>ESPOL</strong>
+            </p>
+            <figure>
+                <iframe
+                src="https://www.google.com/maps/d/embed?mid=1UBvIU63lnyja8u4ufFiVlIoO0NvSpJll&ehbc=2E312F" width="640" height="480">
 
+                </iframe>
+                <figcaption>Guayaquil - Ecuador</figcaption>
+            </figure>
+
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>If you are interested in my services as a Software Developer, do not hesitate to fill out the form to get in touch with me</p>
+            <form action="/send-form" method="post">
+                <fieldset>
+                    <legend>Contact Information</legend>
+                    <p>
+                        <label for="name">Full Name: </label>
+                        <input id="name" type="text" name="name" placeholder="Enter your full name" required>
+                    </p>
+
+                    <p>
+                        <label for="email">Email: </label>
+                        <input id="email" type="email" name="email" placeholder="youremail@example.com">
+                    </p>
+
+                </fieldset>
+                <fieldset>
+                    <legend>Development Approach</legend>
+                    <p>
+                        <label for="frontend">Frontend</label>
+                        <input type="checkbox" id="frontend" name="approaches" value="frontend">
+                    </p>
+                    <p>
+                        <label for="backend">Backend</label>
+                        <input type="checkbox" id="backend" name="approaches" value="backend">
+                    </p>
+
+                    <p>
+                        <label for="datascience">Data Science</label>
+                        <input type="checkbox" id="datascience" name="approaches" value="datascience">
+                    </p>
+
+                </fieldset>
+                <fieldset>
+                    <legend>Project Details</legend>
+                    <p>
+                        <label for="detailmessaje">Tell me more deeply about your project</label>
+                    </p>
+                    <p>
+                        <textarea id="detailmessaje" name="detailmessaje" rows="6" cols="40" required></textarea>
+                    </p>
+                </fieldset>
+                <p>
+                    <button type="submit">Send Form</button>
+                    <button type="reset">Reset Form</button>
+                </p>
+
+
+            </form>
         </section>
 
     </main>
