@@ -5,47 +5,52 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>S1rGreeN Curriculum</title>
     <link rel="icon" type="image/jpg" href="images/Profile Photo.jpg">
+    <link rel="stylesheet" href="stylesheets/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&family=Jura:wght@300..700&display=swap" rel="stylesheet">
 </head>
 <body>
     <header>
-        <nav>
-            <ul>
-                <li><a href="#Projects" title="Projects" target="_blank" alt="Projects">Projects</a></li>
+        <nav id="navi">
+            <ul id="parts">
+                <li><a href="#Projects" title="Projects"  alt="Projects">Projects</a></li>
                 <li><a href="#Education" title="Education" alt="Education">Education</a></li>
                 <li><a href="#Experience" title="Experience" alt="Experience">Experience</a></li>
-                <hr>
+                
             </ul>
         </nav>
+        <hr>
 
     </header>
 
 
     <main>
-        <section id="resume">
+        <section id="Resume">
             <h1>S1rGreeN</h1>
-            <p>Full Stack Developer and Data Science Engineer</p>
 
-            <img src="images/Profile Photo.jpg" alt="Profile Fhoto" width="400" height="400">
+            <img id = "photo" src="images/Profile Photo.jpg" alt="Profile Fhoto" width="400" height="400">
+            
         </section>
 
-        <section>
+        <section id="favsong">
             <p>Just for fun, if you want to explore my resume with my favourite song, you just have to click belown:</p>
-            <iframe width="800" height="200" src="https://www.youtube.com/embed/KBW7m4XsZks?si=4wdf1WJHdoEtvndx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <iframe width="1200" height="300" src="https://www.youtube.com/embed/KBW7m4XsZks?si=4wdf1WJHdoEtvndx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </section>
 
-        <section id="experience">
-            <h2>Work Experience</h2>
+        <section id="Experience">
+            <h2 class="subtitle">Work Experience</h2>
 
         </section>
         
-        <section id="projects">
-            <h2>Projects</h2>
+        <section id="Projects">
+            <h2 class="subtitle">Projects</h2>
         </section>
 
-        <section id="education">
-            <h2>Education</h2>
+        <section id="Education">
+            <h2 class="subtitle">Education</h2>
             <p>
-                Data Science and Artifical Intelligence in Process at <strong>ESPOL</strong>
+                Data Science and Artifical Intelligence Engineer in Process at <strong>ESPOL</strong>
             </p>
             <figure>
                 <iframe
@@ -57,8 +62,8 @@
 
         </section>
 
-        <section id="contact">
-            <h2>Contact</h2>
+        <section id="Contact">
+            <h2 class="subtitle">Contact</h2>
             <p>If you are interested in my services as a Software Developer, do not hesitate to fill out the form to get in touch with me</p>
             <form action="/send-form" method="post">
                 <fieldset>
